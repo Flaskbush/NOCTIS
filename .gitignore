@@ -24,6 +24,7 @@ CMakeUserPresets.json
 *.swp
 *.swo
 *~
+note.*
 
 # CMake generated files
 cmake-build-*/
